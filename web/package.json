@@ -1,0 +1,21 @@
+{
+  "name": "web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Document renderers for Folio",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "b4nchy",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "docx-preview": "^0.4.1",
+    "esbuild": "^0.28.2",
+    "jszip": "^3.10.2",
+    "pptx-preview": "^1.0.7",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  }
+}

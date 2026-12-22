@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A page with a folded corner and a few lines of text. Safe zone is 21..87. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- back page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.35"
+        android:pathData="M42,30h20l12,12v32a4,4 0,0 1,-4 4h-28a4,4 0,0 1,-4 -4v-40a4,4 0,0 1,4 -4z" />
+    <!-- front page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M37,35h19l13,13v29a4,4 0,0 1,-4 4h-28a4,4 0,0 1,-4 -4v-38a4,4 0,0 1,4 -4z" />
+    <!-- folded corner -->
+    <path
+        android:fillColor="#C9CFFF"
+        android:pathData="M56,35l13,13h-9a4,4 0,0 1,-4 -4z" />
+    <!-- text lines -->
+    <path
+        android:fillColor="#3D4FC4"
+        android:pathData="M40,56h22a2,2 0,0 1,0 4h-22a2,2 0,0 1,0 -4zM40,64h22a2,2 0,0 1,0 4h-22a2,2 0,0 1,0 -4zM40,72h14a2,2 0,0 1,0 4h-14a2,2 0,0 1,0 -4z" />
+</vector>
